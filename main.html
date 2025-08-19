@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English With Dipankar Sir</title>
+<style>
+/* Reset & Base */
+* {margin: 0; padding: 0; box-sizing: border-box;}
+body {
+font-family: 'Segoe UI', sans-serif;
+line-height: 1.6;
+color: #333;
+background: #f9f9f9;
+scroll-behavior: smooth;
+}
+
+/* Navigation */
+nav {
+position: fixed;
+top: 0; left: 0;
+width: 100%;
+background: rgba(0,0,0,0.85);
+padding: 1rem;
+z-index: 10;
+display: flex;
+justify-content: center;
+backdrop-filter: blur(5px);
+}
+nav a {
+color: white;
+margin: 0 15px;
+text-decoration: none;
+font-weight: bold;
+transition: color 0.3s;
+}
+nav a:hover {color: #ff9800;}
+
+/* Hero Section */
+header {
+background: url('https://images.unsplash.com/photo-1523580846011-d3a5bc25702b') no-repeat center/cover;
+height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+color: white;
+position: relative;
+overflow: hidden;
+}
+header::after {
+content: "";
+position: absolute;
+top: 0; left: 0; width: 100%; height: 100%;
+background: rgba(0,0,0,0.5);
+}
+header .content {
+position: relative;
+z-index: 2;
+animation: fadeInDown 2s ease;
+}
+header h1 {
+font-size: 3rem;
+margin-bottom: 1rem;
+animation: glow 2s infinite alternate;
+}
+header p {
+font-size: 1.2rem;
+margin-bottom: 2rem;
+}
+header a {
+background: #ff9800;
+color: white;
+padding: 0.8rem 1.5rem;
+border-radius: 30px;
+text-decoration: none;
+font-weight: bold;
+transition: all 0.3s;
+box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+header a:hover {
+background: #e68900;
+transform: scale(1.1);
+}
+
+/* Sections */
+section {
+padding: 4rem 2rem;
+max-width: 1100px;
+margin: auto;
+}
+section h2 {
+text-align: center;
+margin-bottom: 2rem;
+font-size: 2rem;
+color: #222;
+position: relative;
+}
+section h2::after {
+content: "";
+display: block;
+width: 60px;
+height: 3px;
+background: #ff9800;
+margin: 10px auto 0;
+border-radius: 2px;
+}
+
+/* Courses */
+.courses {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 1.5rem;
+}
+.course {
+background: white;
+padding: 1.5rem;
+border-radius: 10px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+transition: all 0.3s ease;
+transform: translateY(50px);
+opacity: 0;
+}
+.course img {
+width: 100%;
+border-radius: 10px;
+margin-bottom: 1rem;
+}
+.course h3 {margin-bottom: 0.5rem;}
+.course:hover {
+transform: scale(1.05) translateY(-10px);
+box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Fees Table */
+.fees {
+margin-top: 2rem;
+overflow-x: auto;
+}
+table {
+width: 100%;
+border-collapse: collapse;
+background: white;
+border-radius: 10px;
+overflow: hidden;
+box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+animation: fadeIn 2s ease;
+}
+th, td {
+padding: 1rem;
+text-align: left;
+border-bottom: 1px solid #ddd;
+}
+th {
+background: #ff9800;
+color: white;
+font-size: 1.1rem;
+}
+tr:hover {background: #fbe9e7;}
+
+/* Contact */
+.contact {
+text-align: center;
+}
+.contact p {margin: 0.5rem 0;}
+.contact-info {
+margin-top: 1.5rem;
+font-weight: bold;
+}
+
+/* Footer */
+footer {
+background: #222;
+color: #ddd;
+text-align: center;
+padding: 1rem;
+margin-top: 2rem;
+}
+
+/* Floating Button */
+.floating-btn {
+position: fixed;
+bottom: 20px;
+right: 20px;
+background: #ff9800;
+color: white;
+padding: 1rem 1.5rem;
+border-radius: 50px;
+font-weight: bold;
+text-decoration: none;
+box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+transition: all 0.3s;
+animation: pulse 2s infinite;
+}
+.floating-btn:hover {
+background: #e68900;
+transform: scale(1.1);
+}
+
+/* Animations */
+@keyframes fadeInDown {
+from {opacity: 0; transform: translateY(-50px);}
+to {opacity: 1; transform: translateY(0);}
+}
+@keyframes fadeIn {
+from {opacity: 0;}
+to {opacity: 1;}
+}
+@keyframes glow {
+from {text-shadow: 0 0 10px #ff9800, 0 0 20px #ff9800;}
+to {text-shadow: 0 0 20px #ff5722, 0 0 30px #ff9800;}
+}
+@keyframes pulse {
+0% {transform: scale(1);}
+50% {transform: scale(1.1);}
+100% {transform: scale(1);}
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+<a href="#home">Home</a>
+<a href="#courses">Courses</a>
+<a href="#fees">Fees</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- Hero Section -->
+<header id="home">
+<div class="content">
+<h1>English With Dipankar Sir</h1>
+<p>Learn English with fun, confidence, and fluency!</p>
+<a href="#courses">Explore Courses</a>
+</div>
+</header>
+
+<!-- Courses -->
+<section id="courses">
+<h2>Our Courses</h2>
+<div class="courses">
+<div class="course">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b" alt="Spoken English">
+<h3>Spoken English</h3>
+<p>Improve fluency, pronunciation, and everyday conversation skills.</p>
+</div>
+<div class="course">
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644" alt="Grammar">
+<h3>English Grammar</h3>
+<p>Master tenses, sentence structures, and advanced grammar rules.</p>
+</div>
+<div class="course">
+<img src="https://images.unsplash.com/photo-1584697964154-4f65eebc1e6e" alt="Exam Prep">
+<h3>Exam Preparation</h3>
+<p>Prepare for IELTS, TOEFL, and other competitive exams.</p>
+</div>
+</div>
+</section>
+
+<!-- Fees -->
+<section id="fees">
+<h2>Fee Structure</h2>
+<div class="fees">
+<table>
+<tr>
+<th>Program</th>
+<th>Schedule</th>
+<th>Fee</th>
+</tr>
+<tr><td>Individual One-to-One</td><td>3 days a week</td><td>₹3000/month</td></tr>
+<tr><td>Individual One-to-One</td><td>2 days a week</td><td>₹2500/month</td></tr>
+<tr><td>Super Two (2 students)</td><td>3 days a week</td><td>₹2500/month</td></tr>
+<tr><td>Super Two (2 students)</td><td>2 days a week</td><td>₹2000/month</td></tr>
+<tr><td>Advanced Batch</td><td>3 days a week</td><td>₹1500/month</td></tr>
+<tr><td>Basic Batch</td><td>3 days a week</td><td>₹1000/month</td></tr>
+</table>
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="contact">
+<p>📍 Address: Coochbehar, West Bengal, 736156</p>
+<p>📞 Phone: +91 7076564849</p>
+<p>📧 Email: englishwithdipankar@gmail.com</p>
+<div class="contact-info">We’re happy to guide you on your English journey!</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<p>© 2025 English With Dipankar Sir | All Rights Reserved</p>
+</footer>
+
+<!-- Floating Register Button -->
+<a href="#contact" class="floating-btn">Register Now</a>
+
+<script>
+// Reveal animations for courses when scrolling
+const courses = document.querySelectorAll('.course');
+window.addEventListener('scroll', () => {
+courses.forEach((course, i) => {
+const rect = course.getBoundingClientRect();
+if(rect.top < window.innerHeight - 100){
+course.style.opacity = '1';
+course.style.transform = 'translateY(0)';
+course.style.transition = `all 0.6s ease ${i * 0.2}s`;
+}
+});
+});
+</script>
+</body>
+</html>
